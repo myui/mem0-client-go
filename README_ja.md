@@ -1,5 +1,11 @@
 # mem0-client-go
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/myui/mem0-client-go.svg)](https://pkg.go.dev/github.com/myui/mem0-client-go)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/myui/mem0-client-go)](go.mod)
+[![Go Report Card](https://goreportcard.com/badge/github.com/myui/mem0-client-go)](https://goreportcard.com/report/github.com/myui/mem0-client-go)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
+[![CI status](https://github.com/myui/mem0-client-go/actions/workflows/ci.yml/badge.svg)](https://github.com/myui/mem0-client-go/actions)
+
 Go client for the [mem0 self-hosted server](https://github.com/mem0ai/mem0#self-hosted-server).
 
 [mem0](https://github.com/mem0ai/mem0) の self-hosted REST API server(FastAPI)を Go から利用するための
