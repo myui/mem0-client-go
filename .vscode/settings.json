@@ -1,0 +1,16 @@
+{
+    "github.copilot.chat.commitMessageGeneration.instructions": [
+        {
+            "text": "Write the commit message in English."
+        },
+        {
+            "text": "Start the commit message with a type that follows the Conventional Commits specification."
+        },
+        {
+            "text": "Keep the commit message concise and clearly describe the changes."
+        },
+        {
+            "text": "Write the commit message so that the changes are easy to understand."
+        }
+    ]
+}
